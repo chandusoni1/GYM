@@ -12,6 +12,11 @@ connectDB();
 
 const app = express();
 
+app.get('/', (req, res) => {
+  res.json({ message: "This is the /i1 endpoint" });
+});
+
+
 // Middleware
 app.use(cors());
 app.use(express.json());
